@@ -1,0 +1,8 @@
+streamlit
+joblib
+re
+nltk
+string
+numpy
+panda
+seaborn
